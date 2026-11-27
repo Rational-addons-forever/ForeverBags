@@ -1,0 +1,18 @@
+## Interface: 16001
+## Title: Forever Bags
+## Notes: Compact, editable groups for the Baganator backpack and bank.
+## Version: 1.5.0
+## Dependencies: Syndicator, Baganator
+## SavedVariables: ForeverBagsDB
+
+Groups.lua
+Defaults.lua
+Profile.lua
+RuleData.lua
+Character.lua
+Rules.lua
+Borders.lua
+Backpack.lua
+Editor.lua
+Keyring.lua
+Layout.lua

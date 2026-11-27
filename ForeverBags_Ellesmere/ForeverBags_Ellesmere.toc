@@ -1,0 +1,7 @@
+## Interface: 16001
+## Title: Forever Bags |cff9aa29a- EllesmereUI|r
+## Notes: Opens the group editor in EllesmereUI and applies the selected window skin.
+## Version: 1.5.0
+## Dependencies: ForeverBags, EllesmereUI
+
+Bridge.lua
